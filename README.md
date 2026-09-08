@@ -1,6 +1,6 @@
-# Scalable Posterior Uncertainty for Density-Based Clustering
+# Scalable posterior uncertainty for density-based clustering
 
-Code accompanying the paper *"Scalable Posterior Uncertainty for Density-Based Clustering"*.
+Code accompanying the paper *"Scalable posterior uncertainty for density-based clustering"* by N. Bariletto and S. G. Walker.
 
 ## Reproducing the experiments
 
